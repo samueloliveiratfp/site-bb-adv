@@ -1,0 +1,1656 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5">
+<meta name="description" content="Bianca Braga Advogada Previdenciária — Orientação especializada em salário-maternidade para gestantes, mães trabalhadoras, autônomas, MEIs e adotantes. Atendimento via WhatsApp em todo o Brasil.">
+<meta name="theme-color" content="#FBF6F1">
+<meta property="og:title" content="Bianca Braga — Salário-Maternidade">
+<meta property="og:description" content="Orientação jurídica especializada em salário-maternidade. Atendimento via WhatsApp em todo o Brasil.">
+<title>Bianca Braga · Advogada Previdenciária — Salário-Maternidade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    /* Paleta — Maternidade Acolhedora */
+    --cream:#FBF6F1;
+    --warm-white:#FEFBF7;
+    --blush:#F5E4DC;
+    --blush-light:#FAEEE7;
+    --rose:#D9A5A0;
+    --rose-deep:#B57B7B;
+    --rose-soft:#E8C5C0;
+    --sage:#A4B5A0;
+    --sage-light:#D4DBC8;
+    --navy:#3D5670;
+    --navy-deep:#1F2D3D;
+    --navy-soft:#5A7090;
+    --text:#3D2E2E;
+    --text-light:#7A6868;
+    --text-muted:#A89090;
+    --gold:#C9A96E;
+    --gold-light:#E8D5B0;
+    --green-wa:#25D366;
+    --green-wa-dark:#1DA851;
+    --green-wa-glow:rgba(37,211,102,0.35);
+    --white:#FFFFFF;
+    --border:rgba(217,165,160,0.22);
+    --shadow-sm:0 2px 8px rgba(61,46,46,0.06);
+    --shadow:0 4px 24px rgba(61,46,46,0.08);
+    --shadow-lg:0 16px 48px rgba(61,46,46,0.12);
+    --radius:14px;
+    --radius-lg:24px;
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth;scroll-padding-top:80px}
+  body{
+    font-family:'DM Sans',-apple-system,BlinkMacSystemFont,sans-serif;
+    background:var(--cream);
+    color:var(--text);
+    overflow-x:hidden;
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  /* ─── NAVBAR ─── */
+  nav{
+    position:fixed;
+    top:0;left:0;right:0;
+    z-index:100;
+    background:rgba(251,246,241,0.92);
+    backdrop-filter:blur(14px);
+    -webkit-backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--border);
+    padding:14px 28px;
+    display:flex;
+    align-items:center;
+    justify-content:flex-start;
+    transition:padding .3s ease;
+  }
+  nav.scrolled{padding:11px 28px;box-shadow:var(--shadow-sm)}
+
+  .nav-logo{display:flex;align-items:center;gap:13px;text-decoration:none}
+  .nav-logo-icon{
+    width:46px;height:46px;
+    background:linear-gradient(135deg,var(--rose-deep) 0%,#9F6868 100%);
+    border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    color:var(--gold);
+    box-shadow:0 4px 14px rgba(181,123,123,0.35);
+    position:relative;
+    overflow:hidden;
+    padding:8px;
+  }
+  .nav-logo-icon svg{
+    width:100%;height:100%;
+    display:block;
+    filter:drop-shadow(0 1px 2px rgba(159,104,104,0.4));
+  }
+  .nav-logo-icon svg .mono-letter{
+    font-family:'Cormorant Garamond','Playfair Display',Georgia,serif;
+    font-weight:500;
+    font-style:italic;
+    fill:currentColor;
+  }
+  .nav-logo-icon::after{
+    content:'';
+    position:absolute;
+    inset:3px;
+    border:1px solid rgba(201,169,110,0.45);
+    border-radius:50%;
+    pointer-events:none;
+  }
+  .nav-logo-text{display:flex;flex-direction:column;line-height:1.2}
+  .nav-logo-name{
+    font-family:'Cormorant Garamond',serif;
+    font-size:19px;font-weight:600;
+    color:var(--navy-deep);
+    letter-spacing:0.3px;
+  }
+  .nav-logo-title{
+    font-size:9.5px;font-weight:600;
+    color:var(--gold);
+    letter-spacing:2px;
+    text-transform:uppercase;
+    margin-top:2px;
+  }
+
+  /* ─── BUTTONS ─── */
+  .btn-whatsapp{
+    background:linear-gradient(135deg,var(--green-wa) 0%,var(--green-wa-dark) 100%);
+    color:white;
+    font-family:'DM Sans',sans-serif;
+    font-size:16px;font-weight:600;
+    padding:18px 32px;
+    border-radius:999px;
+    text-decoration:none;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    box-shadow:0 8px 28px var(--green-wa-glow);
+    transition:all .3s ease;
+    border:none;
+    cursor:pointer;
+    position:relative;
+  }
+  .btn-whatsapp::before{
+    content:'';
+    position:absolute;
+    inset:-4px;
+    background:linear-gradient(135deg,var(--green-wa),var(--green-wa-dark));
+    border-radius:999px;
+    filter:blur(14px);
+    opacity:.35;
+    z-index:-1;
+    transition:opacity .3s ease;
+  }
+  .btn-whatsapp:hover{transform:translateY(-2px);box-shadow:0 12px 36px var(--green-wa-glow)}
+  .btn-whatsapp:hover::before{opacity:.55}
+  .btn-whatsapp svg{width:20px;height:20px;flex-shrink:0}
+
+  /* ─── HERO ─── */
+  .hero{
+    min-height:100vh;
+    min-height:100dvh;
+    padding:110px 20px 100px;
+    position:relative;
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:
+      radial-gradient(ellipse at top, var(--blush-light) 0%, transparent 60%),
+      radial-gradient(ellipse at bottom right, rgba(164,181,160,0.18) 0%, transparent 55%),
+      var(--cream);
+  }
+  .hero::before{
+    content:'';
+    position:absolute;
+    top:-100px;right:-100px;
+    width:400px;height:400px;
+    background:radial-gradient(circle,var(--rose-soft) 0%,transparent 70%);
+    opacity:.35;
+    filter:blur(40px);
+    pointer-events:none;
+  }
+  .hero::after{
+    content:'';
+    position:absolute;
+    bottom:-150px;left:-100px;
+    width:450px;height:450px;
+    background:radial-gradient(circle,var(--sage-light) 0%,transparent 70%);
+    opacity:.4;
+    filter:blur(50px);
+    pointer-events:none;
+  }
+  .hero-content{
+    position:relative;
+    z-index:2;
+    max-width:780px;
+    width:100%;
+    animation:fadeInUp .8s ease-out;
+  }
+
+  .hero-icon{
+    width:78px;height:78px;
+    margin:0 auto 24px;
+    background:linear-gradient(135deg,var(--rose) 0%,var(--rose-deep) 100%);
+    border-radius:24px;
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:
+      0 12px 36px rgba(181,123,123,0.32),
+      inset 0 1px 0 rgba(255,255,255,0.3);
+    position:relative;
+  }
+  .hero-icon::after{
+    content:'';
+    position:absolute;
+    inset:3px;
+    border:1.5px solid rgba(255,255,255,0.3);
+    border-radius:22px;
+    pointer-events:none;
+  }
+  .hero-icon svg{width:38px;height:38px;color:var(--cream)}
+
+  .hero-tag{
+    display:inline-flex;
+    align-items:center;
+    gap:9px;
+    background:rgba(255,255,255,0.7);
+    backdrop-filter:blur(8px);
+    border:1px solid var(--border);
+    padding:9px 20px;
+    border-radius:999px;
+    font-size:11px;
+    font-weight:600;
+    color:var(--rose-deep);
+    letter-spacing:1.6px;
+    text-transform:uppercase;
+    margin-bottom:28px;
+  }
+  .hero-tag-dot{
+    width:7px;height:7px;
+    background:var(--rose);
+    border-radius:50%;
+    animation:pulse 2s ease-in-out infinite;
+  }
+
+  .hero h1{
+    font-family:'Cormorant Garamond',serif;
+    font-size:clamp(1.9rem,5.2vw,3.4rem);
+    font-weight:600;
+    line-height:1.12;
+    color:var(--navy-deep);
+    margin-bottom:18px;
+    letter-spacing:-0.015em;
+  }
+  .hero h1 .value{
+    color:var(--rose-deep);
+    font-weight:700;
+    font-style:normal;
+    white-space:nowrap;
+  }
+
+  .hero-pain{
+    font-family:'Cormorant Garamond',serif;
+    font-style:italic;
+    font-size:clamp(1.15rem,2.7vw,1.55rem);
+    color:var(--rose-deep);
+    margin:0 auto 14px;
+    max-width:620px;
+    font-weight:500;
+    line-height:1.4;
+  }
+
+  .hero-subtitle{
+    font-family:'Cormorant Garamond',serif;
+    font-style:italic;
+    font-size:clamp(1rem,2vw,1.2rem);
+    color:var(--navy);
+    margin:0 auto 22px;
+    max-width:560px;
+    font-weight:500;
+    opacity:0.85;
+  }
+
+  .hero-desc{
+    font-size:clamp(0.95rem,1.8vw,1.05rem);
+    color:var(--text-light);
+    max-width:620px;
+    margin:0 auto 24px;
+    line-height:1.7;
+  }
+  .hero-desc strong{color:var(--text);font-weight:600}
+
+  .hero-cta-line{
+    font-family:'Cormorant Garamond',serif;
+    font-style:italic;
+    font-size:clamp(1.05rem,2.1vw,1.3rem);
+    color:var(--navy-deep);
+    margin:0 auto 22px;
+    max-width:580px;
+    font-weight:500;
+    line-height:1.45;
+  }
+
+  .hero-cta-wrap{
+    display:flex;
+    justify-content:center;
+    margin-bottom:44px;
+  }
+
+  .hero-badges{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:24px 36px;
+    padding-top:30px;
+    border-top:1px solid var(--border);
+    max-width:680px;
+    margin:0 auto;
+  }
+  .hero-badge{
+    display:flex;
+    align-items:center;
+    gap:9px;
+    font-size:13.5px;
+    color:var(--text-light);
+    font-weight:500;
+  }
+  .hero-badge svg{
+    width:18px;height:18px;
+    color:var(--rose-deep);
+    flex-shrink:0;
+  }
+
+  .scroll-hint{
+    position:absolute;
+    bottom:24px;left:50%;
+    transform:translateX(-50%);
+    font-size:10px;
+    color:var(--text-muted);
+    letter-spacing:2.5px;
+    text-transform:uppercase;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:10px;
+    z-index:2;
+  }
+  .scroll-hint::after{
+    content:'';
+    width:1px;height:28px;
+    background:linear-gradient(to bottom,var(--rose),transparent);
+    animation:scrollDot 2.4s ease-in-out infinite;
+  }
+
+  /* ─── SECTION BASE ─── */
+  section{
+    padding:90px 20px;
+    position:relative;
+  }
+  .container{
+    max-width:1140px;
+    margin:0 auto;
+  }
+  .section-tag{
+    display:inline-block;
+    color:var(--rose-deep);
+    font-size:11.5px;
+    font-weight:600;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    margin-bottom:14px;
+  }
+  .section-title{
+    font-family:'Cormorant Garamond',serif;
+    font-size:clamp(1.9rem,4.5vw,3rem);
+    font-weight:600;
+    color:var(--navy-deep);
+    line-height:1.15;
+    letter-spacing:-0.01em;
+  }
+  .section-subtitle{
+    color:var(--text-light);
+    font-size:clamp(0.98rem,1.6vw,1.1rem);
+    line-height:1.7;
+    margin-top:16px;
+    max-width:680px;
+  }
+
+  /* ─── EMPATIA ─── */
+  .empathy{
+    background:var(--warm-white);
+    text-align:center;
+  }
+  .empathy-content{
+    max-width:760px;
+    margin:0 auto;
+  }
+  .empathy h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:clamp(2rem,5vw,3.2rem);
+    font-weight:600;
+    color:var(--navy-deep);
+    line-height:1.15;
+    margin-bottom:32px;
+    letter-spacing:-0.01em;
+  }
+  .empathy p{
+    color:var(--text-light);
+    font-size:clamp(1rem,1.8vw,1.08rem);
+    line-height:1.85;
+    margin-bottom:22px;
+  }
+  .empathy-card{
+    background:white;
+    border-left:4px solid var(--rose);
+    padding:28px 32px;
+    border-radius:var(--radius);
+    margin-top:36px;
+    box-shadow:var(--shadow);
+    text-align:left;
+  }
+  .empathy-card p{
+    color:var(--text);
+    font-size:1.05rem;
+    margin:0;
+    line-height:1.75;
+  }
+  .empathy-card strong{
+    color:var(--rose-deep);
+    font-weight:600;
+  }
+
+  /* ─── AUDIENCE / PARA QUEM É ─── */
+  .audience{
+    background:var(--cream);
+    overflow:hidden;
+  }
+  .audience-grid{
+    display:grid;
+    grid-template-columns:1fr 1.2fr;
+    gap:64px;
+    align-items:start;
+  }
+  .audience-left{position:sticky;top:110px}
+  .audience-left .section-title{margin-top:6px}
+  .audience-left p{
+    color:var(--text-light);
+    line-height:1.7;
+    margin-top:20px;
+  }
+  .audience-list{
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+  }
+  .audience-item{
+    background:var(--warm-white);
+    border:1px solid var(--border);
+    padding:20px 22px;
+    border-radius:var(--radius);
+    display:flex;
+    gap:15px;
+    align-items:flex-start;
+    transition:all .3s ease;
+  }
+  .audience-item:hover{
+    border-color:var(--rose);
+    transform:translateX(4px);
+    box-shadow:var(--shadow-sm);
+  }
+  .audience-icon{
+    width:30px;height:30px;
+    background:var(--sage);
+    border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    flex-shrink:0;
+    box-shadow:0 2px 8px rgba(164,181,160,0.4);
+  }
+  .audience-icon svg{width:15px;height:15px;color:white}
+  .audience-text{
+    color:var(--text);
+    font-size:0.97rem;
+    line-height:1.6;
+    padding-top:3px;
+  }
+  .audience-text strong{
+    color:var(--navy-deep);
+    font-weight:600;
+  }
+
+  /* ─── PILLARS ─── */
+  .pillars{
+    background:linear-gradient(180deg,var(--navy-deep) 0%,var(--navy) 100%);
+    color:var(--cream);
+    text-align:center;
+    overflow:hidden;
+    position:relative;
+  }
+  .pillars::before{
+    content:'';
+    position:absolute;
+    top:0;left:0;right:0;bottom:0;
+    background:
+      radial-gradient(ellipse at top left, rgba(217,165,160,0.12) 0%, transparent 50%),
+      radial-gradient(ellipse at bottom right, rgba(164,181,160,0.1) 0%, transparent 50%);
+    pointer-events:none;
+  }
+  .pillars-header{
+    position:relative;
+    z-index:2;
+    max-width:720px;
+    margin:0 auto 60px;
+  }
+  .pillars .section-tag{color:var(--rose-soft)}
+  .pillars .section-title{color:var(--cream)}
+  .pillars .section-subtitle{
+    color:rgba(251,246,241,0.75);
+    margin-left:auto;margin-right:auto;
+  }
+  .pillars-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+    position:relative;
+    z-index:2;
+  }
+  .pillar{
+    background:rgba(255,255,255,0.045);
+    border:1px solid rgba(217,165,160,0.18);
+    backdrop-filter:blur(8px);
+    padding:32px 24px;
+    border-radius:var(--radius-lg);
+    text-align:left;
+    position:relative;
+    transition:all .35s ease;
+  }
+  .pillar:hover{
+    background:rgba(255,255,255,0.075);
+    border-color:rgba(217,165,160,0.4);
+    transform:translateY(-4px);
+  }
+  .pillar-number{
+    position:absolute;
+    top:24px;right:24px;
+    font-family:'Cormorant Garamond',serif;
+    font-size:32px;
+    font-weight:500;
+    color:rgba(217,165,160,0.4);
+    font-style:italic;
+  }
+  .pillar-icon{
+    width:50px;height:50px;
+    background:linear-gradient(135deg,var(--rose) 0%,var(--rose-deep) 100%);
+    border-radius:14px;
+    display:flex;align-items:center;justify-content:center;
+    margin-bottom:24px;
+    box-shadow:0 8px 20px rgba(181,123,123,0.35);
+  }
+  .pillar-icon svg{width:24px;height:24px;color:white}
+  .pillar h3{
+    font-family:'Cormorant Garamond',serif;
+    font-size:1.4rem;
+    font-weight:600;
+    color:var(--cream);
+    margin-bottom:20px;
+    line-height:1.2;
+  }
+  .pillar-block{margin-bottom:18px}
+  .pillar-block:last-child{margin-bottom:0}
+  .pillar-label{
+    font-size:10.5px;
+    font-weight:600;
+    color:var(--rose-soft);
+    letter-spacing:1.6px;
+    text-transform:uppercase;
+    margin-bottom:7px;
+  }
+  .pillar-text{
+    font-size:14px;
+    color:rgba(251,246,241,0.82);
+    line-height:1.65;
+  }
+
+  /* ─── INFO / VOCÊ SABIA ─── */
+  .info{
+    background:var(--warm-white);
+  }
+  .info-card{
+    background:linear-gradient(135deg,var(--blush-light) 0%,var(--warm-white) 100%);
+    border:1px solid var(--border);
+    padding:42px 44px;
+    border-radius:var(--radius-lg);
+    display:flex;
+    gap:32px;
+    align-items:flex-start;
+    box-shadow:var(--shadow);
+    max-width:920px;
+    margin:0 auto;
+  }
+  .info-icon{
+    width:78px;height:78px;
+    background:linear-gradient(135deg,var(--rose) 0%,var(--rose-deep) 100%);
+    border-radius:20px;
+    display:flex;align-items:center;justify-content:center;
+    flex-shrink:0;
+    box-shadow:0 10px 24px rgba(181,123,123,0.3);
+  }
+  .info-icon svg{width:36px;height:36px;color:white}
+  .info-content h3{
+    font-family:'Cormorant Garamond',serif;
+    font-size:clamp(1.4rem,3vw,1.8rem);
+    font-weight:600;
+    color:var(--navy-deep);
+    margin-bottom:14px;
+    line-height:1.25;
+  }
+  .info-content p{
+    color:var(--text-light);
+    line-height:1.75;
+    font-size:0.97rem;
+  }
+  .info-content strong{
+    color:var(--rose-deep);
+    font-weight:600;
+  }
+
+  /* ─── AUTHORITY / TRAJETÓRIA ─── */
+  .authority{
+    background:linear-gradient(180deg,var(--navy) 0%,var(--navy-deep) 100%);
+    color:var(--cream);
+    text-align:center;
+    overflow:hidden;
+    position:relative;
+  }
+  .authority::before{
+    content:'';
+    position:absolute;
+    top:50%;left:50%;
+    width:600px;height:600px;
+    transform:translate(-50%,-50%);
+    background:radial-gradient(circle,rgba(217,165,160,0.1) 0%,transparent 70%);
+    pointer-events:none;
+  }
+  .authority-content{position:relative;z-index:2}
+  .authority .section-tag{color:var(--rose-soft)}
+  .authority .section-title{color:var(--cream)}
+  .authority .section-subtitle{
+    color:rgba(251,246,241,0.72);
+    margin:16px auto 0;
+  }
+  .authority-divider{
+    width:60px;height:2px;
+    background:linear-gradient(90deg,var(--rose),var(--gold));
+    margin:32px auto 56px;
+    border-radius:2px;
+  }
+  .stats-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+    max-width:920px;
+    margin:0 auto;
+  }
+  .stat{
+    text-align:center;
+  }
+  .stat-value{
+    font-family:'Cormorant Garamond',serif;
+    font-size:clamp(2.8rem,5.5vw,4rem);
+    font-weight:500;
+    color:var(--rose-soft);
+    line-height:1;
+    letter-spacing:-0.02em;
+    margin-bottom:8px;
+  }
+  .stat-value .small{
+    font-size:0.55em;
+    vertical-align:middle;
+    margin-right:2px;
+  }
+  .stat-label{
+    color:rgba(251,246,241,0.85);
+    font-size:13.5px;
+    font-weight:500;
+    line-height:1.5;
+    max-width:170px;
+    margin:0 auto;
+  }
+
+  /* ─── HOW IT WORKS ─── */
+  .how{
+    background:var(--cream);
+    text-align:center;
+  }
+  .how-header{
+    max-width:680px;
+    margin:0 auto 60px;
+  }
+  .how-steps{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:24px;
+    position:relative;
+  }
+  .how-steps::before{
+    content:'';
+    position:absolute;
+    top:48px;left:16.66%;right:16.66%;
+    height:2px;
+    background:linear-gradient(90deg,transparent,var(--rose-soft) 20%,var(--rose-soft) 80%,transparent);
+    z-index:0;
+  }
+  .step{
+    background:white;
+    padding:40px 28px;
+    border-radius:var(--radius-lg);
+    box-shadow:var(--shadow);
+    position:relative;
+    z-index:1;
+    transition:all .3s ease;
+  }
+  .step:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+  .step-num{
+    width:54px;height:54px;
+    margin:0 auto 22px;
+    background:linear-gradient(135deg,var(--navy) 0%,var(--navy-deep) 100%);
+    border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Cormorant Garamond',serif;
+    font-size:24px;
+    font-weight:600;
+    color:var(--rose-soft);
+    box-shadow:0 6px 18px rgba(31,45,61,0.25);
+    border:3px solid var(--cream);
+  }
+  .step h3{
+    font-family:'Cormorant Garamond',serif;
+    font-size:1.35rem;
+    font-weight:600;
+    color:var(--navy-deep);
+    margin-bottom:12px;
+  }
+  .step p{
+    color:var(--text-light);
+    font-size:14.5px;
+    line-height:1.65;
+  }
+
+  /* ─── FORM ─── */
+  .form-section{
+    background:linear-gradient(180deg,var(--navy-deep) 0%,var(--navy) 100%);
+    color:var(--cream);
+    text-align:center;
+    position:relative;
+    overflow:hidden;
+  }
+  .form-section::before{
+    content:'';
+    position:absolute;
+    top:0;left:0;right:0;bottom:0;
+    background:
+      radial-gradient(ellipse at top right, rgba(217,165,160,0.15) 0%, transparent 55%),
+      radial-gradient(ellipse at bottom left, rgba(164,181,160,0.1) 0%, transparent 55%);
+    pointer-events:none;
+  }
+  .form-header{
+    position:relative;z-index:2;
+    max-width:680px;
+    margin:0 auto 44px;
+  }
+  .form-section .section-tag{color:var(--rose-soft)}
+  .form-section .section-title{color:var(--cream)}
+  .form-section .section-subtitle{
+    color:rgba(251,246,241,0.78);
+    margin:16px auto 0;
+  }
+  .form-card{
+    background:white;
+    color:var(--text);
+    padding:44px 40px;
+    border-radius:var(--radius-lg);
+    max-width:540px;
+    margin:0 auto;
+    box-shadow:0 24px 60px rgba(0,0,0,0.25);
+    position:relative;
+    z-index:2;
+  }
+  .form-card h3{
+    font-family:'Cormorant Garamond',serif;
+    font-size:1.85rem;
+    font-weight:600;
+    color:var(--navy-deep);
+    text-align:center;
+    margin-bottom:8px;
+  }
+  .form-card-sub{
+    text-align:center;
+    color:var(--text-muted);
+    font-size:13.5px;
+    margin-bottom:30px;
+  }
+  .form-group{margin-bottom:18px;text-align:left}
+  .form-group label{
+    display:block;
+    font-size:13.5px;
+    font-weight:600;
+    color:var(--text);
+    margin-bottom:7px;
+  }
+  .form-group label .req{color:var(--rose-deep);margin-left:3px}
+  .form-control{
+    width:100%;
+    padding:14px 16px;
+    background:var(--cream);
+    border:1.5px solid var(--border);
+    border-radius:10px;
+    font-family:'DM Sans',sans-serif;
+    font-size:15px;
+    color:var(--text);
+    transition:all .2s ease;
+  }
+  .form-control:focus{
+    outline:none;
+    border-color:var(--rose);
+    background:white;
+    box-shadow:0 0 0 4px rgba(217,165,160,0.15);
+  }
+  .form-control::placeholder{color:var(--text-muted)}
+  select.form-control{
+    appearance:none;
+    -webkit-appearance:none;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%23B57B7B' d='M6 8L0 0h12z'/%3E%3C/svg%3E");
+    background-repeat:no-repeat;
+    background-position:right 16px center;
+    background-color:var(--cream);
+    padding-right:42px;
+    cursor:pointer;
+  }
+  .form-submit{
+    width:100%;
+    margin-top:10px;
+    padding:18px 28px;
+    font-size:16px;
+  }
+  .form-disclaimer{
+    margin-top:18px;
+    font-size:12.5px;
+    color:var(--text-muted);
+    text-align:center;
+    line-height:1.6;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:7px;
+    flex-wrap:wrap;
+  }
+  .form-disclaimer svg{
+    width:14px;height:14px;
+    color:var(--sage);
+    flex-shrink:0;
+  }
+
+  /* ─── FOOTER ─── */
+  footer{
+    background:#1A1310;
+    color:#A89090;
+    padding:64px 20px 28px;
+  }
+  .footer-grid{
+    max-width:1140px;
+    margin:0 auto;
+    display:grid;
+    grid-template-columns:1.4fr 1fr 1fr;
+    gap:48px;
+    padding-bottom:40px;
+    border-bottom:1px solid rgba(217,165,160,0.12);
+  }
+  .footer-logo{
+    display:flex;
+    align-items:center;
+    gap:11px;
+    margin-bottom:18px;
+  }
+  .footer-logo-icon{
+    width:48px;height:48px;
+    background:linear-gradient(135deg,var(--rose-deep) 0%,#9F6868 100%);
+    border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    color:var(--gold);
+    position:relative;
+    padding:8px;
+    overflow:hidden;
+  }
+  .footer-logo-icon svg{
+    width:100%;height:100%;
+    display:block;
+  }
+  .footer-logo-icon svg .mono-letter{
+    font-family:'Cormorant Garamond','Playfair Display',Georgia,serif;
+    font-weight:500;
+    font-style:italic;
+    fill:currentColor;
+  }
+  .footer-logo-icon::after{
+    content:'';
+    position:absolute;
+    inset:3px;
+    border:1px solid rgba(201,169,110,0.45);
+    border-radius:50%;
+    pointer-events:none;
+  }
+  .footer-logo-text{display:flex;flex-direction:column;line-height:1.2}
+  .footer-logo-name{
+    font-family:'Cormorant Garamond',serif;
+    font-size:19px;font-weight:600;
+    color:white;
+  }
+  .footer-logo-title{
+    font-size:9.5px;font-weight:600;
+    color:var(--gold);
+    letter-spacing:2px;
+    text-transform:uppercase;
+    margin-top:2px;
+  }
+  .footer-about{
+    color:#A89090;
+    font-size:14px;
+    line-height:1.7;
+    margin-bottom:18px;
+    max-width:340px;
+  }
+  .footer-mission{
+    font-family:'Cormorant Garamond',serif;
+    font-style:italic;
+    color:var(--rose);
+    font-size:15px;
+  }
+  .footer-col h4{
+    font-family:'Cormorant Garamond',serif;
+    color:white;
+    font-size:18px;
+    font-weight:600;
+    margin-bottom:18px;
+  }
+  .footer-item{
+    display:flex;
+    align-items:flex-start;
+    gap:11px;
+    margin-bottom:12px;
+    font-size:14px;
+    color:#A89090;
+    text-decoration:none;
+    transition:color .2s ease;
+  }
+  a.footer-item:hover{color:var(--rose-soft)}
+  .footer-item svg{
+    width:16px;height:16px;
+    color:var(--rose);
+    flex-shrink:0;
+    margin-top:2px;
+  }
+  .footer-cta{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    background:linear-gradient(135deg,var(--green-wa) 0%,var(--green-wa-dark) 100%);
+    color:white;
+    padding:11px 18px;
+    border-radius:999px;
+    font-size:13.5px;
+    font-weight:600;
+    text-decoration:none;
+    margin-top:6px;
+    transition:transform .2s ease;
+  }
+  .footer-cta:hover{transform:translateY(-2px)}
+  .footer-cta svg{width:14px;height:14px;color:white}
+  .footer-professional{
+    font-size:14px;
+    line-height:1.6;
+  }
+  .footer-professional .name{
+    color:white;
+    font-weight:600;
+    margin-bottom:2px;
+  }
+  .footer-professional .role{
+    color:var(--rose);
+    font-size:12.5px;
+  }
+  .footer-bottom{
+    max-width:1140px;
+    margin:0 auto;
+    padding-top:28px;
+    text-align:center;
+    font-size:12px;
+    color:#6B5454;
+    line-height:1.7;
+  }
+  .footer-bottom strong{color:#8A7575}
+
+  /* ─── FAB WHATSAPP ─── */
+  .fab-wa{
+    position:fixed;
+    bottom:22px;right:22px;
+    width:58px;height:58px;
+    background:linear-gradient(135deg,var(--green-wa) 0%,var(--green-wa-dark) 100%);
+    border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 8px 24px var(--green-wa-glow),0 4px 12px rgba(0,0,0,0.15);
+    z-index:99;
+    text-decoration:none;
+    transition:all .3s ease;
+    animation:fabPulse 2.4s ease-in-out infinite;
+  }
+  .fab-wa::before{
+    content:'';
+    position:absolute;
+    inset:-6px;
+    background:var(--green-wa);
+    border-radius:50%;
+    opacity:0;
+    animation:fabRipple 2.4s ease-out infinite;
+  }
+  .fab-wa:hover{transform:scale(1.08)}
+  .fab-wa svg{width:28px;height:28px;color:white;position:relative;z-index:1}
+
+  /* ─── ANIMATIONS ─── */
+  @keyframes fadeInUp{
+    from{opacity:0;transform:translateY(28px)}
+    to{opacity:1;transform:translateY(0)}
+  }
+  @keyframes pulse{
+    0%,100%{opacity:1;transform:scale(1)}
+    50%{opacity:.55;transform:scale(1.15)}
+  }
+  @keyframes scrollDot{
+    0%{opacity:.3;transform:scaleY(.4)}
+    50%{opacity:1;transform:scaleY(1)}
+    100%{opacity:.3;transform:scaleY(.4)}
+  }
+  @keyframes fabPulse{
+    0%,100%{transform:scale(1)}
+    50%{transform:scale(1.06)}
+  }
+  @keyframes fabRipple{
+    0%{opacity:.4;transform:scale(1)}
+    100%{opacity:0;transform:scale(1.5)}
+  }
+  .reveal{opacity:0;transform:translateY(28px);transition:all .8s ease-out}
+  .reveal.visible{opacity:1;transform:translateY(0)}
+
+  /* ─── RESPONSIVE ─── */
+  @media(max-width:900px){
+    section{padding:64px 20px}
+    .audience-grid{grid-template-columns:1fr;gap:36px}
+    .audience-left{position:static}
+    .pillars-grid{grid-template-columns:repeat(2,1fr)}
+    .stats-grid{grid-template-columns:repeat(2,1fr);gap:36px}
+    .how-steps{grid-template-columns:1fr;gap:18px}
+    .how-steps::before{display:none}
+    .footer-grid{grid-template-columns:1fr;gap:36px}
+    .info-card{flex-direction:column;padding:32px 26px;text-align:left;gap:20px}
+  }
+  @media(max-width:600px){
+    nav{padding:12px 18px}
+    .nav-logo-icon{width:42px;height:42px;padding:7px}
+    .nav-logo-name{font-size:16.5px}
+    .nav-logo-title{font-size:8.5px;letter-spacing:1.6px}
+
+    .hero{padding:90px 18px 70px;min-height:auto}
+    .hero-icon{width:62px;height:62px;border-radius:18px}
+    .hero-icon svg{width:28px;height:28px}
+    .hero-tag{font-size:9.5px;padding:7px 14px;letter-spacing:1.2px}
+    .hero h1{font-size:1.7rem;line-height:1.18;margin-bottom:14px}
+    .hero h1 .value{font-size:1.05em}
+    .hero-pain{font-size:1.05rem;margin-bottom:10px;padding:0 6px;line-height:1.4}
+    .hero-subtitle{font-size:0.95rem;margin:0 auto 16px;padding:0 8px}
+    .hero-desc{font-size:0.93rem;margin-bottom:18px;line-height:1.7;padding:0 4px}
+    .hero-cta-line{font-size:1rem;margin-bottom:18px;padding:0 6px}
+    .btn-whatsapp{padding:17px 22px;font-size:15px;width:100%;max-width:360px;letter-spacing:0.2px}
+    .hero-cta-wrap{padding:0 6px}
+    .hero-badges{gap:12px 18px;padding-top:22px;font-size:12px}
+    .hero-badge{font-size:12px;gap:6px}
+    .hero-badge svg{width:15px;height:15px}
+    .scroll-hint{display:none}
+
+    .empathy h2{font-size:1.85rem;margin-bottom:24px}
+    .empathy p{font-size:0.97rem;line-height:1.75}
+    .empathy-card{padding:22px 22px}
+    .empathy-card p{font-size:0.97rem}
+
+    .section-title{font-size:1.85rem}
+    .section-subtitle{font-size:0.95rem}
+
+    .audience-item{padding:16px 18px;gap:13px}
+    .audience-icon{width:26px;height:26px}
+    .audience-icon svg{width:13px;height:13px}
+    .audience-text{font-size:0.94rem}
+
+    .pillars-grid{grid-template-columns:1fr;gap:16px}
+    .pillar{padding:28px 22px}
+    .pillar-number{font-size:28px;top:20px;right:20px}
+    .pillar-icon{width:46px;height:46px}
+    .pillar h3{font-size:1.25rem}
+    .pillar-text{font-size:13.5px}
+
+    .info-card{padding:28px 22px;border-radius:18px}
+    .info-icon{width:62px;height:62px}
+    .info-icon svg{width:30px;height:30px}
+    .info-content h3{font-size:1.3rem;margin-bottom:12px}
+    .info-content p{font-size:0.94rem}
+
+    .stats-grid{gap:30px 24px}
+    .stat-value{font-size:2.4rem}
+    .stat-label{font-size:12.5px}
+
+    .step{padding:32px 22px}
+    .step-num{width:48px;height:48px;font-size:21px}
+    .step h3{font-size:1.2rem}
+    .step p{font-size:13.5px}
+
+    .form-card{padding:32px 24px;border-radius:18px}
+    .form-card h3{font-size:1.55rem}
+    .form-control{padding:13px 14px;font-size:14.5px}
+    .form-submit{padding:16px 24px;font-size:15px}
+    .form-disclaimer{font-size:12px}
+
+    footer{padding:48px 18px 24px}
+    .footer-grid{gap:32px;padding-bottom:32px}
+    .footer-logo-icon{width:42px;height:42px;padding:7px}
+
+    .fab-wa{width:54px;height:54px;bottom:18px;right:18px}
+    .fab-wa svg{width:26px;height:26px}
+  }
+
+  @media(max-width:380px){
+    .nav-logo-title{display:none}
+    .hero h1{font-size:1.55rem;line-height:1.2}
+    .hero h1 .value{font-size:1em}
+    .hero-pain{font-size:0.98rem}
+    .hero-subtitle{font-size:0.9rem}
+    .hero-cta-line{font-size:0.95rem}
+    .hero-tag{font-size:9px;letter-spacing:1px;padding:6px 12px}
+  }
+
+  /* Reduce motion */
+  @media(prefers-reduced-motion:reduce){
+    *,*::before,*::after{
+      animation-duration:.01ms!important;
+      transition-duration:.01ms!important;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- ─── NAVBAR ─── -->
+<nav id="nav">
+  <a href="#" class="nav-logo">
+    <div class="nav-logo-icon" aria-label="Logo Bianca Braga da Costa">
+      <svg viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <!-- C: arco envolvente como moldura -->
+        <path d="M 37 10 A 18 18 0 1 0 37 40"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              opacity="0.85" />
+        <!-- B: letra italic central, dominante -->
+        <text x="14" y="38"
+              class="mono-letter"
+              font-size="34"
+              font-weight="600">B</text>
+      </svg>
+    </div>
+    <div class="nav-logo-text">
+      <span class="nav-logo-name">Bianca Braga</span>
+      <span class="nav-logo-title">Advogada Previdenciária</span>
+    </div>
+  </a>
+</nav>
+
+<!-- ─── 1. HERO ─── -->
+<section class="hero" id="hero">
+  <div class="hero-content">
+    <div class="hero-icon">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+    </div>
+
+    <div class="hero-tag">
+      <span class="hero-tag-dot"></span>
+      Salário-Maternidade · Direito da Mãe
+    </div>
+
+    <h1>
+      Tem gestantes recebendo mais de <span class="value">R$6.000</span> de salário-maternidade
+    </h1>
+
+    <p class="hero-pain">E muitas mães só descobrem isso quando já é tarde demais</p>
+
+    <p class="hero-subtitle">Tranquilidade financeira para você cuidar do que importa</p>
+
+    <p class="hero-desc">
+      Você está grávida, acaba de ter o bebê ou adotou uma criança? Mesmo se for <strong>autônoma, MEI, contribuinte individual ou desempregada</strong>, você pode ter direito ao salário-maternidade. Não aceite um "não" do INSS sem antes consultar uma advogada especializada.
+    </p>
+
+    <p class="hero-cta-line">Você não precisa esperar mais para descobrir se também é o seu caso.</p>
+
+    <div class="hero-cta-wrap">
+      <a href="https://wa.me/5563992560454?text=Oi%2C%20gostaria%20de%20saber%20sobre%20o%20sal%C3%A1rio%20maternidade!" target="_blank" rel="noopener" class="btn-whatsapp">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Falar pelo WhatsApp agora
+      </a>
+    </div>
+
+    <div class="hero-badges">
+      <div class="hero-badge">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        OAB/TO 7.024 · OAB/PA 39.026-A
+      </div>
+      <div class="hero-badge">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        Análise inicial sem custo
+      </div>
+      <div class="hero-badge">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        100% online · Todo o Brasil
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-hint">Role para ver mais</div>
+</section>
+
+<!-- ─── 2. EMPATIA ─── -->
+<section class="empathy">
+  <div class="container empathy-content reveal">
+    <h2>Você não precisa enfrentar o INSS sozinha</h2>
+    <p>
+      Esse momento já pede muito de você. Aprender a cuidar de um bebê, recuperar o corpo, dormir pouco, tomar decisões importantes em meio ao cansaço. Ainda ter que descobrir sozinha como o INSS funciona, juntar documentos certos e brigar contra uma negativa que não devia ter acontecido é injusto.
+    </p>
+    <p>
+      Muitas mães perdem o salário-maternidade porque alguém disse que "não dava", porque aceitaram um indeferimento que poderia ser revertido, ou porque nem chegaram a pedir achando que não tinham direito. E tem ainda quem nunca ouviu falar da <strong>dupla filiação previdenciária</strong>, que em alguns casos permite receber mais de um benefício.
+    </p>
+
+    <div class="empathy-card">
+      <p>
+        Na <strong>Bianca Braga Advocacia Previdenciária</strong>, a gente cuida do seu pedido do começo ao fim. Análise inicial sem custo, conversa pelo WhatsApp, sem juridiquês. Se for preciso ir para a Justiça, vamos com você.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ─── 3. PARA QUEM É ─── -->
+<section class="audience">
+  <div class="container">
+    <div class="audience-grid">
+      <div class="audience-left reveal">
+        <div class="section-tag">Para quem é</div>
+        <h2 class="section-title">Você se reconhece em alguma destas situações?</h2>
+        <p>Se qualquer uma delas é a sua, vale conversar. Em muitos desses casos, a mãe acha que não tem direito e tem.</p>
+      </div>
+
+      <div class="audience-list">
+        <div class="audience-item reveal">
+          <div class="audience-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <div class="audience-text"><strong>Você está grávida ou teve filho recentemente</strong> e trabalha de carteira assinada ou como empregada doméstica.</div>
+        </div>
+
+        <div class="audience-item reveal">
+          <div class="audience-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <div class="audience-text"><strong>Você é autônoma, MEI ou contribuinte individual</strong> e está em dúvida sobre carência ou sobre o valor que tem direito a receber.</div>
+        </div>
+
+        <div class="audience-item reveal">
+          <div class="audience-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <div class="audience-text"><strong>Você está desempregada agora</strong>, mas já trabalhou de carteira assinada antes. Em muitos casos, basta 1 contribuição válida e estar dentro do chamado "período de graça" para garantir o benefício.</div>
+        </div>
+
+        <div class="audience-item reveal">
+          <div class="audience-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <div class="audience-text"><strong>Você adotou ou está em processo de adoção.</strong> Casais homoafetivos e adotantes homens também têm direito (decisão do STF e IN 188/2025).</div>
+        </div>
+
+        <div class="audience-item reveal">
+          <div class="audience-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <div class="audience-text"><strong>Você teve o pedido negado pelo INSS</strong> e quer saber se ainda dá para reverter.</div>
+        </div>
+
+        <div class="audience-item reveal">
+          <div class="audience-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <div class="audience-text"><strong>Você é trabalhadora rural (segurada especial)</strong> e não sabe que documentos precisa juntar para conseguir o benefício.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── 4. PILARES ─── -->
+<section class="pillars">
+  <div class="container">
+    <div class="pillars-header reveal">
+      <div class="section-tag">Como atuamos</div>
+      <h2 class="section-title">Os quatro pilares do nosso trabalho</h2>
+      <p class="section-subtitle">A gente acompanha seu pedido desde a primeira conversa até o INSS reconhecer o direito. Se for preciso, vamos para a Justiça.</p>
+    </div>
+
+    <div class="pillars-grid">
+      <div class="pillar reveal">
+        <div class="pillar-number">01</div>
+        <div class="pillar-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        </div>
+        <h3>Análise do Seu Direito</h3>
+        <div class="pillar-block">
+          <div class="pillar-label">O quê</div>
+          <p class="pillar-text">A gente olha o seu caso a fundo: sua categoria, suas contribuições, quanto você pode receber e se vale tentar pelo INSS ou ir direto para a Justiça.</p>
+        </div>
+        <div class="pillar-block">
+          <div class="pillar-label">Por quê</div>
+          <p class="pillar-text">É essa análise que descobre coisas que passam batido. Como a dupla filiação, que pode dobrar o valor que você recebe.</p>
+        </div>
+      </div>
+
+      <div class="pillar reveal">
+        <div class="pillar-number">02</div>
+        <div class="pillar-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+        </div>
+        <h3>Organização dos Documentos</h3>
+        <div class="pillar-block">
+          <div class="pillar-label">O quê</div>
+          <p class="pillar-text">A gente te ajuda a juntar comprovante de filiação, CNIS, atestado médico, certidão de nascimento ou termo de guarda. Você só precisa enviar o que tem em mãos.</p>
+        </div>
+        <div class="pillar-block">
+          <div class="pillar-label">Por quê</div>
+          <p class="pillar-text">A maioria dos indeferimentos acontece por documento errado ou faltando. Quando está tudo certo desde o começo, o INSS não tem motivo para negar.</p>
+        </div>
+      </div>
+
+      <div class="pillar reveal">
+        <div class="pillar-number">03</div>
+        <div class="pillar-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <h3>Acompanhamento no INSS</h3>
+        <div class="pillar-block">
+          <div class="pillar-label">O quê</div>
+          <p class="pillar-text">A gente protocola o pedido pelo Meu INSS, fica de olho no andamento, controla os prazos e responde a qualquer exigência que apareça.</p>
+        </div>
+        <div class="pillar-block">
+          <div class="pillar-label">Por quê</div>
+          <p class="pillar-text">Pedido sem acompanhamento perde prazo e é arquivado. Com a gente, nenhuma exigência fica sem resposta.</p>
+        </div>
+      </div>
+
+      <div class="pillar reveal">
+        <div class="pillar-number">04</div>
+        <div class="pillar-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3>Atuação Judicial Quando Precisa</h3>
+        <div class="pillar-block">
+          <div class="pillar-label">O quê</div>
+          <p class="pillar-text">Se o INSS negar ou cessar o benefício sem motivo, a gente entra com recurso administrativo e, se for o caso, com ação judicial.</p>
+        </div>
+        <div class="pillar-block">
+          <div class="pillar-label">Por quê</div>
+          <p class="pillar-text">A Justiça já decidiu várias vezes a favor das mães em situações parecidas com a sua. Aceitar um "não" administrativo às vezes significa abrir mão de um direito.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── 5. VOCÊ SABIA ─── -->
+<section class="info">
+  <div class="container">
+    <div class="info-card reveal">
+      <div class="info-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      </div>
+      <div class="info-content">
+        <h3>Você sabia? Mesmo desempregada, dá para receber salário-maternidade</h3>
+        <p>
+          O salário-maternidade é pago por <strong>120 dias (4 meses)</strong>. Em alguns casos, como adoção ou gravidez de risco, pode chegar a 180 dias. E o que muita gente não sabe: <strong>se você está desempregada agora, ainda pode ter direito</strong>. Existe o chamado "período de graça", que protege seus direitos por 12 a 24 meses depois da sua última contribuição. Para autônomas e MEIs, a regra de carência é outra. Decisões recentes do STF e a IN 188/2025 ampliaram tudo isso. Hoje, a <strong>dupla filiação previdenciária</strong> pode dobrar o valor que você recebe em alguns casos. E adotantes têm direito, qualquer que seja o gênero ou a orientação.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── 6. AUTORIDADE / TRAJETÓRIA ─── -->
+<section class="authority">
+  <div class="container authority-content reveal">
+    <div class="section-tag">Trajetória profissional</div>
+    <h2 class="section-title">Mais de uma década só com direito previdenciário</h2>
+    <p class="section-subtitle">A Dra. Bianca atende mães em todo o Brasil e conhece o INSS por dentro.</p>
+
+    <div class="authority-divider"></div>
+
+    <div class="stats-grid">
+      <div class="stat">
+        <div class="stat-value"><span class="small">+</span>10</div>
+        <div class="stat-label">Anos atuando em direito previdenciário</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value">100<span class="small">%</span></div>
+        <div class="stat-label">Foco em direitos da mãe trabalhadora</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value">2</div>
+        <div class="stat-label">Registros na OAB: Tocantins e Pará</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value">BR</div>
+        <div class="stat-label">Atendimento online em todo o país</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── 7. COMO FUNCIONA ─── -->
+<section class="how">
+  <div class="container">
+    <div class="how-header reveal">
+      <div class="section-tag">Como funciona</div>
+      <h2 class="section-title">O que acontece quando você chama no WhatsApp?</h2>
+      <p class="section-subtitle" style="margin-left:auto;margin-right:auto">Três passos simples até saber se você tem direito.</p>
+    </div>
+
+    <div class="how-steps">
+      <div class="step reveal">
+        <div class="step-num">1</div>
+        <h3>Você manda mensagem</h3>
+        <p>Clica no botão do WhatsApp e conta um pouco da sua situação. Pode ser por áudio se for mais fácil. Sem formulário longo.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">2</div>
+        <h3>A gente analisa</h3>
+        <p>A Dra. Bianca olha seu caso e te explica direitinho o que você tem direito. Inclusive se cabe a dupla filiação no seu caso.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">3</div>
+        <h3>Você decide</h3>
+        <p>Se quiser seguir com a gente, definimos juntas o melhor caminho. Pelo INSS ou direto na Justiça. Sem pressa, sem pressão.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── 8. FORMULÁRIO ─── -->
+<section class="form-section" id="contato">
+  <div class="container">
+    <div class="form-header reveal">
+      <div class="section-tag">Fale com a gente</div>
+      <h2 class="section-title">Vamos conversar sobre o seu caso</h2>
+      <p class="section-subtitle">Preenche aqui que a gente te chama no WhatsApp em poucos minutos.</p>
+    </div>
+
+    <div class="form-card reveal">
+      <h3>Análise Gratuita do Seu Caso</h3>
+      <p class="form-card-sub">Bianca Braga Advocacia · Resposta via WhatsApp</p>
+
+      <div class="form-group">
+        <label for="nome">Nome Completo<span class="req">*</span></label>
+        <input type="text" id="nome" class="form-control" placeholder="Como devemos te chamar?" required>
+      </div>
+
+      <div class="form-group">
+        <label for="whats">WhatsApp (com DDD)<span class="req">*</span></label>
+        <input type="tel" id="whats" class="form-control" placeholder="(00) 00000-0000" required>
+      </div>
+
+      <div class="form-group">
+        <label for="situacao">Sua Situação<span class="req">*</span></label>
+        <select id="situacao" class="form-control" required>
+          <option value="">Selecione uma opção</option>
+          <option value="gestante-clt">Estou grávida (CLT / carteira assinada)</option>
+          <option value="gestante-mei">Estou grávida (autônoma, MEI ou contribuinte individual)</option>
+          <option value="gestante-desempregada">Estou grávida e estou desempregada</option>
+          <option value="teve-bebe">Já tive o bebê e ainda não solicitei</option>
+          <option value="adotante">Adotei ou estou em processo de adoção</option>
+          <option value="negado">Tive o pedido negado pelo INSS</option>
+          <option value="rural">Sou trabalhadora rural (segurada especial)</option>
+          <option value="outra">Outra situação / Tenho dúvidas</option>
+        </select>
+      </div>
+
+      <button type="button" id="enviarForm" class="btn-whatsapp form-submit">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Entrar em Contato pelo WhatsApp
+      </button>
+
+      <div class="form-disclaimer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        Análise sem custo · Sem compromisso · Resposta em minutos
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo">
+        <div class="footer-logo-icon" aria-label="Logo Bianca Braga da Costa">
+          <svg viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M 37 10 A 18 18 0 1 0 37 40"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  opacity="0.85" />
+            <text x="14" y="38"
+                  class="mono-letter"
+                  font-size="34"
+                  font-weight="600">B</text>
+          </svg>
+        </div>
+        <div class="footer-logo-text">
+          <span class="footer-logo-name">Bianca Braga</span>
+          <span class="footer-logo-title">Advocacia Previdenciária</span>
+        </div>
+      </div>
+      <p class="footer-about">
+        A gente cuida do salário-maternidade de mães em todo o Brasil. Atendimento pelo WhatsApp, sem juridiquês e sem você precisar sair de casa.
+      </p>
+      <p class="footer-mission">"Você não precisa entender de tudo. Eu entendo por você."</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contato</h4>
+      <a href="tel:+5563992560454" class="footer-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        (63) 99256-0454
+      </a>
+      <a href="mailto:brga1993@gmail.com" class="footer-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22 6 12 13 2 6"/></svg>
+        brga1993@gmail.com
+      </a>
+      <div class="footer-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Tocantins, Brasil
+      </div>
+      <a href="https://wa.me/5563992560454?text=Oi%2C%20gostaria%20de%20saber%20sobre%20o%20sal%C3%A1rio%20maternidade!" target="_blank" rel="noopener" class="footer-cta">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Chamar no WhatsApp
+      </a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Atuação</h4>
+      <div class="footer-professional">
+        <div class="name">Dra. Bianca Braga da Costa</div>
+        <div class="role">Advogada Previdenciária</div>
+        <div class="role" style="margin-top:4px;color:var(--gold);font-weight:600;letter-spacing:0.5px">OAB/TO 7.024 · OAB/PA 39.026-A</div>
+      </div>
+      <div class="footer-professional" style="margin-top:18px">
+        <div class="name" style="font-size:13.5px;font-weight:500;color:#A89090">Áreas de atuação</div>
+        <div class="role" style="color:#8A7575;font-size:12.5px;margin-top:6px;line-height:1.65">
+          Salário-Maternidade · Auxílio-Maternidade · Adoção · Dupla Filiação · Recursos Administrativos · Ações Judiciais
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <strong>Bianca Braga Advocacia Previdenciária</strong> · Todos os direitos reservados<br>
+    Este site tem caráter exclusivamente informativo, em conformidade com o Provimento 205/2021 do Conselho Federal da OAB. As informações aqui contidas não substituem a análise individualizada do caso por profissional habilitado.
+  </div>
+</footer>
+
+<!-- ─── FAB WHATSAPP ─── -->
+<a href="https://wa.me/5563992560454?text=Oi%2C%20gostaria%20de%20saber%20sobre%20o%20sal%C3%A1rio%20maternidade!" target="_blank" rel="noopener" class="fab-wa" aria-label="Conversar no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script>
+  // Navbar scroll effect
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 30);
+  });
+
+  // Reveal on scroll
+  const reveals = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+  reveals.forEach(r => io.observe(r));
+
+  // Phone mask BR
+  const phone = document.getElementById('whats');
+  if (phone) {
+    phone.addEventListener('input', (e) => {
+      let v = e.target.value.replace(/\D/g, '').slice(0, 11);
+      if (v.length > 10)      v = v.replace(/(\d{2})(\d{5})(\d{0,4})/, '($1) $2-$3');
+      else if (v.length > 6)  v = v.replace(/(\d{2})(\d{4,5})(\d{0,4})/, '($1) $2-$3');
+      else if (v.length > 2)  v = v.replace(/(\d{2})(\d{0,5})/, '($1) $2');
+      else if (v.length > 0)  v = v.replace(/(\d{0,2})/, '($1');
+      e.target.value = v;
+    });
+  }
+
+  // Form -> WhatsApp
+  const situacaoMap = {
+    'gestante-clt':'Estou grávida (CLT / carteira assinada)',
+    'gestante-mei':'Estou grávida (autônoma, MEI ou contribuinte individual)',
+    'gestante-desempregada':'Estou grávida e estou desempregada',
+    'teve-bebe':'Já tive o bebê e ainda não solicitei',
+    'adotante':'Adotei ou estou em processo de adoção',
+    'negado':'Tive o pedido negado pelo INSS',
+    'rural':'Sou trabalhadora rural (segurada especial)',
+    'outra':'Outra situação / Tenho dúvidas'
+  };
+
+  document.getElementById('enviarForm').addEventListener('click', () => {
+    const nome = document.getElementById('nome').value.trim();
+    const whats = document.getElementById('whats').value.trim();
+    const situacao = document.getElementById('situacao').value;
+
+    if (!nome) { alert('Por favor, informe seu nome completo.'); document.getElementById('nome').focus(); return; }
+    if (!whats || whats.replace(/\D/g, '').length < 10) { alert('Por favor, informe um WhatsApp válido com DDD.'); document.getElementById('whats').focus(); return; }
+    if (!situacao) { alert('Por favor, selecione sua situação.'); document.getElementById('situacao').focus(); return; }
+
+    const msg =
+      `Oi, gostaria de saber sobre o salário maternidade!\n\n` +
+      `*Nome:* ${nome}\n` +
+      `*WhatsApp:* ${whats}\n` +
+      `*Situação:* ${situacaoMap[situacao] || situacao}`;
+
+    const url = `https://wa.me/5563992560454?text=${encodeURIComponent(msg)}`;
+    window.open(url, '_blank', 'noopener');
+  });
+</script>
+
+</body>
+</html>
